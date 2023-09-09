@@ -1,0 +1,1 @@
+<small>My small font custom footer</small>
