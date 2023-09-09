@@ -1,4 +1,4 @@
-# Page 2 of wiki (Headibg 1)
+# Page 2 of wiki (Heading 1)
 
 ## Heading 2
 
