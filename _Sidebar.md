@@ -1,2 +1,2 @@
-* page 1 tbd link...
-* [page 2 tbd link...](Page-2)
+* [Home](Home)
+* [Page 2](Page-2)
